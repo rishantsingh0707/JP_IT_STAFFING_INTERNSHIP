@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Java Developer (Contract)",
+        "company": "ABC Technologies",
+        "recruiterName": "John Smith",
+        "email": "john.smith@example.com",
+        "location": "Remote",
+        "posted": "2 hours ago",
+        "description": "Looking for an experienced Java Developer for a 6-month contract."
+    },
+    {
+        "title": "Senior Java Developer",
+        "company": "XYZ Solutions",
+        "recruiterName": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "location": "USA",
+        "posted": "10 hours ago",
+        "description": "Immediate requirement for a Senior Java Developer."
+    }
+]
